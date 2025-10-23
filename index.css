@@ -1,0 +1,19 @@
+color: rgb(0, 0, 255);
+  /* same as
+  color: blue;
+  color: #0000ff;
+  color: #00f;
+  color: hsl(0, 100%, 50%); */font-style: bold;
+/*
+other possible value
+ font-style:normal;
+ font-style:italic;
+ font-style:oblique;
+*/
+text-decoration: none;
+/*
+other possible value
+ text-decoration:underline;
+ text-decoration:overline;
+ text-decoration:line-through;
+*/
